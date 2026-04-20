@@ -1,0 +1,224 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Анна Смирнова",
+      "email": "anna.s@example.com",
+      "phone": "+7 900 111-22-33",
+      "course": "Математика 9 класс",
+      "status": "active",
+      "registeredAt": "2025-01-10T10:00:00.000Z",
+      "homeworkCompleted": 12,
+      "managerComment": "Стабильно сдаёт ДЗ, рекомендовать олимпиадный модуль."
+    },
+    {
+      "id": 2,
+      "name": "Иван Петров",
+      "email": "ivan.p@example.com",
+      "phone": "+7 901 222-33-44",
+      "course": "Физика 10 класс",
+      "status": "active",
+      "registeredAt": "2025-02-03T14:30:00.000Z",
+      "homeworkCompleted": 5,
+      "managerComment": "Пропуски занятий, созвониться с родителями."
+    },
+    {
+      "id": 3,
+      "name": "Мария Козлова",
+      "email": "maria.k@example.com",
+      "phone": "+7 902 333-44-55",
+      "course": "Русский язык 8 класс",
+      "status": "excluded",
+      "registeredAt": "2024-11-20T09:15:00.000Z",
+      "homeworkCompleted": 2,
+      "managerComment": "Исключена по заявлению семьи."
+    },
+    {
+      "id": 4,
+      "name": "Дмитрий Волков",
+      "email": "dmitry.v@example.com",
+      "phone": "+7 903 444-55-66",
+      "course": "Информатика 11 класс",
+      "status": "active",
+      "registeredAt": "2025-03-01T08:00:00.000Z",
+      "homeworkCompleted": 18,
+      "managerComment": ""
+    },
+    {
+      "homeworkCompleted": 0,
+      "managerComment": "",
+      "registeredAt": "2026-04-19T11:15:56.009Z",
+      "name": "Андрей",
+      "email": "and@gmail.com",
+      "phone": "89040656332",
+      "course": "Информатика",
+      "status": "active",
+      "id": 5
+    },
+    {
+      "id": 6,
+      "name": "Елена Орлова",
+      "email": "elena.o@example.com",
+      "phone": "+7 904 555-66-77",
+      "course": "Химия 10 класс",
+      "status": "active",
+      "registeredAt": "2025-01-22T12:00:00.000Z",
+      "homeworkCompleted": 7,
+      "managerComment": ""
+    },
+    {
+      "id": 7,
+      "name": "Сергей Николаев",
+      "email": "sergey.n@example.com",
+      "phone": "+7 905 666-77-88",
+      "course": "Математика 11 класс",
+      "status": "active",
+      "registeredAt": "2025-02-14T09:45:00.000Z",
+      "homeworkCompleted": 14,
+      "managerComment": "Сильный по алгебре."
+    },
+    {
+      "id": 8,
+      "name": "Ольга Фёдорова",
+      "email": "olga.f@example.com",
+      "phone": "+7 906 777-88-99",
+      "course": "Английский язык 9 класс",
+      "status": "active",
+      "registeredAt": "2025-02-28T16:20:00.000Z",
+      "homeworkCompleted": 9,
+      "managerComment": ""
+    },
+    {
+      "id": 9,
+      "name": "Павел Соколов",
+      "email": "pavel.s@example.com",
+      "phone": "+7 907 888-99-00",
+      "course": "Физика 9 класс",
+      "status": "excluded",
+      "registeredAt": "2024-12-05T11:00:00.000Z",
+      "homeworkCompleted": 1,
+      "managerComment": "Неоплата."
+    },
+    {
+      "id": 10,
+      "name": "Татьяна Белова",
+      "email": "tatyana.b@example.com",
+      "phone": "+7 908 999-00-11",
+      "course": "Биология 8 класс",
+      "status": "active",
+      "registeredAt": "2025-03-10T08:30:00.000Z",
+      "homeworkCompleted": 6,
+      "managerComment": ""
+    },
+    {
+      "id": 11,
+      "name": "Кирилл Морозов",
+      "email": "kirill.m@example.com",
+      "phone": "+7 909 000-11-22",
+      "course": "Информатика 10 класс",
+      "status": "active",
+      "registeredAt": "2025-03-12T13:10:00.000Z",
+      "homeworkCompleted": 11,
+      "managerComment": ""
+    },
+    {
+      "id": 12,
+      "name": "Наталья Васильева",
+      "email": "natalya.v@example.com",
+      "phone": "+7 910 111-22-33",
+      "course": "Литература 9 класс",
+      "status": "active",
+      "registeredAt": "2025-03-15T10:00:00.000Z",
+      "homeworkCompleted": 8,
+      "managerComment": ""
+    },
+    {
+      "id": 13,
+      "name": "Артём Зайцев",
+      "email": "artem.z@example.com",
+      "phone": "+7 911 222-33-44",
+      "course": "История 8 класс",
+      "status": "active",
+      "registeredAt": "2025-03-18T15:40:00.000Z",
+      "homeworkCompleted": 4,
+      "managerComment": ""
+    },
+    {
+      "id": 14,
+      "name": "Виктория Павлова",
+      "email": "victoria.p@example.com",
+      "phone": "+7 912 333-44-55",
+      "course": "География 7 класс",
+      "status": "active",
+      "registeredAt": "2025-03-20T09:00:00.000Z",
+      "homeworkCompleted": 3,
+      "managerComment": ""
+    },
+    {
+      "id": 15,
+      "name": "Максим Лебедев",
+      "email": "max.l@example.com",
+      "phone": "+7 913 444-55-66",
+      "course": "Математика 8 класс",
+      "status": "active",
+      "registeredAt": "2025-03-22T12:12:00.000Z",
+      "homeworkCompleted": 10,
+      "managerComment": ""
+    },
+    {
+      "id": 16,
+      "name": "София Громова",
+      "email": "sofia.g@example.com",
+      "phone": "+7 914 555-66-77",
+      "course": "Музыка 6 класс",
+      "status": "active",
+      "registeredAt": "2025-03-25T14:00:00.000Z",
+      "homeworkCompleted": 2,
+      "managerComment": ""
+    },
+    {
+      "id": 17,
+      "name": "Георгий Степанов",
+      "email": "georgy.s@example.com",
+      "phone": "+7 915 666-77-88",
+      "course": "Физика 11 класс",
+      "status": "excluded",
+      "registeredAt": "2024-10-01T10:00:00.000Z",
+      "homeworkCompleted": 0,
+      "managerComment": "Перевод в другую школу."
+    },
+    {
+      "id": 18,
+      "name": "Алиса Егорова",
+      "email": "alisa.e@example.com",
+      "phone": "+7 916 777-88-99",
+      "course": "Русский язык 7 класс",
+      "status": "active",
+      "registeredAt": "2025-04-01T11:30:00.000Z",
+      "homeworkCompleted": 5,
+      "managerComment": ""
+    },
+    {
+      "id": 19,
+      "name": "Роман Титов",
+      "email": "roman.t@example.com",
+      "phone": "+7 917 888-99-00",
+      "course": "Химия 9 класс",
+      "status": "active",
+      "registeredAt": "2025-04-02T08:15:00.000Z",
+      "homeworkCompleted": 6,
+      "managerComment": ""
+    },
+    {
+      "id": 20,
+      "name": "Полина Кравцова",
+      "email": "polina.k@example.com",
+      "phone": "+7 918 999-00-11",
+      "course": "Английский язык 10 класс",
+      "status": "active",
+      "registeredAt": "2025-04-05T16:45:00.000Z",
+      "homeworkCompleted": 7,
+      "managerComment": ""
+    }
+  ]
+}
