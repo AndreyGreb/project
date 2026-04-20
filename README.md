@@ -43,7 +43,7 @@ npm run preview
 ## Структура и решения
 
 - **FSD архитектура** 
-- **`src/features/students/studentsApi.ts`** — все запросы к `/students` через RTK Query (`getStudents` с параметрами `_sort`, `_order`, `name_like`, `status`).
+- **`src/features/students/api/studentsApi.ts`** — все запросы к `/students` через RTK Query (`getStudents` с параметрами `_sort`, `_order`, `name_like`, `status`).
 - **`src/app/store.ts`** — подключение API reducer и middleware.
 - **Страницы**: список (`/`), создание (`/students/new`), карточка (`/students/:id`).
 - **Фильтры в URL** `q` — поиск по имени (с debounce), `status` — активный/исключён/все, `order` — порядок сортировки по дате регистрации.
